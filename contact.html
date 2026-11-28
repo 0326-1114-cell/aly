@@ -1,1 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Aly's Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#ffd1dc;--yellow:#fffbd0;--text:#5a3a45;--accent:#f48fb1;--deep:#c2185b}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--pink);color:var(--text);font-family:'Quicksand',Arial,sans-serif;line-height:1.6}
+    header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:1rem 2rem;background:var(--yellow)}
+    .logo{margin:0;font-family:'Pacifico',cursive;font-weight:normal;font-size:1.8rem}
+    nav ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+    nav a{display:block;padding:.4rem 1rem;border-radius:20px;color:var(--text);text-decoration:none;font-weight:bold}
+    nav a:hover,nav a.active{background:var(--accent);color:#fff}
+    main{max-width:1000px;margin:0 auto;padding:2rem 1rem}
+    a{color:var(--deep)}
+
+    .banner{position:relative;background:var(--accent);color:#fff;text-align:center;border-radius:20px;padding:2rem 1rem}
+    .banner h2{margin:0 0 .5rem;font-family:'Pacifico',cursive;font-weight:normal;font-size:2rem}
+    .banner p{margin:0}
+    .sticker{position:absolute;font-size:2.6rem}
+    .s1{left:12px;top:-18px;transform:rotate(-15deg)}
+    .s2{right:18px;bottom:10px;transform:rotate(12deg)}
+
+    .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2.2rem 1.5rem;margin:2.5rem 0}
+    .contact-card{position:relative;background:var(--yellow);border:3px dotted var(--accent);border-radius:25px;padding:2.2rem 1.4rem 1.4rem;text-align:center;transition:transform .25s}
+    .contact-card:hover{transform:translateY(-8px)}
+    .contact-card h3{margin:0 0 .6rem;color:var(--deep)}
+    .contact-card p{margin:0 0 .4rem}
+    .contact-card a{font-weight:700;word-break:break-word}
+    .badge{position:absolute;top:-22px;left:50%;margin-left:-28px;width:56px;height:56px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;background:#fff;border:3px solid var(--accent);border-radius:50%}
+
+    .social{list-style:none;padding:0;margin:0}
+    .social li{margin-bottom:.6rem;padding:.5rem .8rem;background:#fff;border-radius:15px}
+
+    .form-card{max-width:650px;margin:0 auto 2rem;background:var(--yellow);border:3px dotted var(--accent);border-radius:30px;padding:2rem 1.5rem}
+    .form-card h2{margin:0 0 1rem;text-align:center;font-family:'Pacifico',cursive;font-weight:normal;color:var(--deep)}
+    label{display:block;margin-top:1rem;font-weight:700}
+    input,textarea{width:100%;padding:.7rem;border:2px solid var(--pink);border-radius:15px;font-family:inherit;font-size:1rem;background:#fff;color:var(--text)}
+    input:focus,textarea:focus{outline:none;border-color:var(--accent)}
+    .btn{display:block;margin:1.5rem auto 0;padding:.7rem 2rem;border:none;border-radius:999px;background:var(--accent);color:#fff;font-family:inherit;font-size:1.05rem;font-weight:700;cursor:pointer}
+    .btn:hover{background:var(--deep)}
+    .note{margin:.8rem 0 0;text-align:center;font-size:.85rem}
+
+    footer{text-align:center;padding:1rem;background:var(--yellow)}
+    @media (max-width:700px){header{flex-direction:column;text-align:center}nav ul{justify-content:center}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Aly's Space</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li><a href="dreams.html">Dreams</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <span class="sticker s1">💌</span>
+      <span class="sticker s2">📱</span>
+      <h2>Contact Me</h2>
+      <p>Let's keep in touch! 💗</p>
+    </section>
+
+    <section class="contact-grid">
+      <article class="contact-card">
+        <span class="badge">🎓</span>
+        <h3>School Gmail Account</h3>
+        <p><a href="mailto:0326-1114@lspu.edu.ph">0326-1114@lspu.edu.ph</a></p>
+      </article>
+
+      <article class="contact-card">
+        <span class="badge">📧</span>
+        <h3>Personal Gmail Account</h3>
+        <p><a href="mailto:mallarialyssadanielle@gmail.com">mallarialyssadanielle@gmail.com</a></p>
+      </article>
+
+      <article class="contact-card">
+        <span class="badge">🌐</span>
+        <h3>Social Media Platforms</h3>
+        <ul class="social">
+          <li>📘 Facebook: <a href="#">Alyssa Mallari</a></li>
+          <li>📸 Instagram: <a href="https://www.instagram.com/daneyyyi/" target="_blank" rel="noopener">@daneyyyi</a></li>
+          <li>🎵 TikTok: <a href="https://www.tiktok.com/@daneyyyi.i" target="_blank" rel="noopener">@daneyyyi.i</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="form-card">
+      <h2>Send a Message</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="What is this about?">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+
+        <button class="btn" type="submit">Send message 💌</button>
+        <p class="note">This form is for design only. It does not send messages.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alyssa Mallari | ITEC 101 Final Project</p>
+  </footer>
+</body>
+</html>
 
