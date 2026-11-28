@@ -1,7 +1,7 @@
 /* ===== Base ===== */
 :root{--pink:#ffd1dc;--yellow:#fffbd0;--text:#5a3a45;--accent:#f48fb1}
 *{box-sizing:border-box}
-body{margin:0;background:var(--pink);color:var(--text);font-family:Arial,sans-serif;line-height:1.6}
+body{margin:0;background:var(--pink);color:var(--text);font-family:'Dancing Script',cursive;font-size:1.2rem;line-height:1.6}
 header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:1rem 2rem;background:var(--yellow)}
 .logo{margin:0;font-size:1.8rem}
 nav ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
@@ -69,7 +69,7 @@ header,main,footer{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){.bubbles span{animation:none}}
 
 /* ===== Favorites ===== */
-.fav,.fav input,.fav button{font-family:'Quicksand',Arial,sans-serif}
+.fav,.fav input,.fav button{font-family:'Dancing Script',cursive}
 .fav h1,.fav h2,.fav .q{font-family:'Pacifico',cursive;font-weight:normal}
 .fav-banner{position:relative;overflow:visible}
 .sticker{position:absolute;font-size:2.6rem;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
@@ -111,3 +111,8 @@ header,main,footer{position:relative;z-index:1}
   .profile{width:200px;height:200px}
   .big{font-size:1.6rem}
 }
+
+/* ===== Cursive everywhere ===== */
+body,input,textarea,button,th,td,li,p,figcaption,label,nav a,.btn,.who,.quote-label{font-family:'Dancing Script',cursive !important}
+nav a,.btn,label{font-size:1.25rem}
+h1,h2,h3,.logo,.big,.q,.quote-main{font-family:'Pacifico',cursive !important;font-weight:normal}
