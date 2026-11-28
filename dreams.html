@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dreams | Aly's Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#ffd1dc;--yellow:#fffbd0;--text:#5a3a45;--accent:#f48fb1}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--pink);color:var(--text);font-family:'Quicksand',Arial,sans-serif;line-height:1.6}
+    header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:1rem 2rem;background:var(--yellow)}
+    .logo{margin:0;font-family:'Pacifico',cursive;font-weight:normal;font-size:1.8rem}
+    nav ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+    nav a{display:block;padding:.4rem 1rem;border-radius:20px;color:var(--text);text-decoration:none;font-weight:bold}
+    nav a:hover,nav a.active{background:var(--accent);color:#fff}
+    main{max-width:1000px;margin:0 auto;padding:2rem 1rem}
+    .banner{position:relative;background:var(--accent);color:#fff;text-align:center;border-radius:20px;padding:2rem 1rem}
+    .banner h2{margin:0 0 .5rem;font-family:'Pacifico',cursive;font-weight:normal;font-size:2rem}
+    .banner p{margin:0}
+    .sticker{position:absolute;font-size:2.6rem}
+    .s1{left:12px;top:-18px;transform:rotate(-15deg)}
+    .s2{right:18px;bottom:10px;transform:rotate(12deg)}
+    .s3{right:14px;top:-18px;transform:rotate(15deg)}
+    .dream-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.2rem 1.5rem;margin:2.5rem 0}
+    .dream-card{position:relative;background:var(--yellow);border:3px dotted var(--accent);border-radius:25px;padding:2.2rem 1.4rem 1.4rem;transition:transform .25s}
+    .dream-card:hover{transform:translateY(-8px)}
+    .dream-card.wide{grid-column:1/-1}
+    .dream-card h3{margin:0 0 .8rem;text-align:center;color:#c2185b}
+    .dream-card ul{list-style:none;padding:0;margin:0}
+    .dream-card li{margin-bottom:.7rem;padding:.5rem .8rem;background:#fff;border-radius:15px}
+    .dream-card p{margin:0}
+    .badge{position:absolute;top:-22px;left:50%;margin-left:-28px;width:56px;height:56px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;background:#fff;border:3px solid var(--accent);border-radius:50%}
+    .future-self{position:relative;background:var(--accent);color:#fff;text-align:center;border-radius:30px;padding:2.5rem 1.5rem 2rem}
+    .future-self h2{margin:0 0 .8rem;font-family:'Pacifico',cursive;font-weight:normal}
+    .future-self p{max-width:600px;margin:0 auto;font-size:1.15rem}
+    footer{text-align:center;padding:1rem;background:var(--yellow)}
+    @media (max-width:700px){header{flex-direction:column;text-align:center}nav ul{justify-content:center}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Aly's Space</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li><a href="dreams.html" class="active">Dreams</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <span class="sticker s1">🌟</span>
+      <span class="sticker s2">☁️</span>
+      <h2>My Dreams and Bucket List</h2>
+      <p>Big dreams, soft hours, and happy hours 💗</p>
+    </section>
+
+    <section class="dream-grid">
+      <article class="dream-card wide">
+        <span class="badge">💼</span>
+        <h3>Career Goals and Professional Aspirations</h3>
+        <p>I don't have a definite dream yet, and that's okay. For now, I want to explore what I'm good at, whether it's writing, dancing, teaching, or something I haven't discovered yet. My dream is to find a career where I can be myself and help others at the same time.</p>
+      </article>
+
+      <article class="dream-card">
+        <span class="badge">✈️</span>
+        <h3>Places I Dream of Visiting</h3>
+        <ul>
+          <li>🇰🇷 South Korea: for K-dramas, K-food, and Seoul in real life</li>
+          <li>🇯🇵 Japan: for the aesthetic, food, and cute stuff</li>
+          <li>🌍 Anywhere, as long as I'm with my favorite people. I'm G anytime, anywhere!</li>
+        </ul>
+      </article>
+
+      <article class="dream-card">
+        <span class="badge">📚</span>
+        <h3>Skills I Want to Learn</h3>
+        <ul>
+          <li>🍳 Learn how to cook, starting with not being scared to fry an egg</li>
+          <li>✍️ Improve my writing and journalism skills</li>
+          <li>💃 Learn how to dance better and try new styles</li>
+          <li>🎙️ Be more confident speaking in front of people</li>
+        </ul>
+      </article>
+
+      <article class="dream-card">
+        <span class="badge">🏆</span>
+        <h3>Personal Achievements</h3>
+        <ul>
+          <li>🎓 Graduate and make my family proud</li>
+          <li>💪 Finish something I started without giving up</li>
+          <li>💸 Travel using my own money</li>
+          <li>🌷 Become the version of me that my younger self would be proud of</li>
+        </ul>
+      </article>
+
+      <article class="dream-card">
+        <span class="badge">🎡</span>
+        <h3>Experiences I Wish to Have</h3>
+        <ul>
+          <li>🎬 Watch a K-drama filming or concert live</li>
+          <li>🎒 Travel with no plan, just spontaneous</li>
+          <li>🏅 Join a dance competition again</li>
+          <li>☕ Have "soft hours" turned into happy hours, with no overthinking</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="future-self">
+      <span class="sticker s3">💌</span>
+      <h2>My Future Self</h2>
+      <p>I see my future self as a spontaneous, kind, and confident woman. Someone who still loves pink, still gets tired easily, but never stops trying. Someone who finally knows what she wants, and goes for it.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alyssa Mallari | ITEC 101 Final Project</p>
+  </footer>
+</body>
+</html>
